@@ -5,8 +5,8 @@ LICENSE = "NVIDIA-Proprietary"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=2cc00be68c1227a7c42ff3620ef75d05"
 
 SRC_URI = "https://developer.download.nvidia.com/compute/nvidia-driver/redist/fabricmanager/linux-x86_64/fabricmanager-linux-x86_64-${PV}-archive.tar.xz"
-SRC_URI[md5sum] = "a71788f11f6edabf69df32a7b9dcfa68"
-SRC_URI[sha256sum] = "8d24cacde4554d471899ad426f46a349d5ca0a2e8acd45c2a76381c8f496491e"
+SRC_URI[md5sum] = "00c21ef573b73e631a16939ac6b5a99c"
+SRC_URI[sha256sum] = "47701e31f7e4218434a7d9e383ca612952126190ea314e786fb6ee3d36cd017e"
 
 S = "${WORKDIR}/fabricmanager-linux-x86_64-${PV}-archive"
 

@@ -7,8 +7,8 @@ NVIDIA_SRC = "${WORKDIR}/${NVIDIA_ARCHIVE_NAME}"
 SRC_URI = " \
     https://us.download.nvidia.com/tesla/${PV}/${NVIDIA_ARCHIVE_NAME}.run \
 "
-SRC_URI[md5sum] = "4d0264e320d09f614b086c3ad99a75c5"
-SRC_URI[sha256sum] = "0256867e082caf93d7b25fa7c8e69b316062a9c6c72c6e228fad7b238c6fa17d"
+SRC_URI[md5sum] = "56662e512d860e10493a2df2b7509c74"
+SRC_URI[sha256sum] = "36203b8960b7e49c8a42f6ba1f5863cde34a05e93d2b24b798af06dd846f6b82"
 
 RDEPENDS:${PN} = "nvidia-modprobe-config"
 
