@@ -18,16 +18,12 @@ do_compile[noexec] = "1"
 do_install() {
     # Create directories
     install -d ${D}${libdir}
-    install -d ${D}${bindir}
 
     # Install libraries
     install -m 0755 ${S}/lib/libnvidia-nscq.so.${PV} ${D}${libdir}
     ln -sf libnvidia-nscq.so.${PV} ${D}${libdir}/libnvidia-nscq.so.2.0
     ln -sf libnvidia-nscq.so.2.0 ${D}${libdir}/libnvidia-nscq.so.2
     ln -sf libnvidia-nscq.so.2 ${D}${libdir}/libnvidia-nscq.so
-
-    # Install binaries
-    install -m 0755 ${S}/bin/nscq-cli ${D}${bindir}
 }
 
 FILES:${PN} = "\
@@ -35,5 +31,4 @@ FILES:${PN} = "\
     ${libdir}/libnvidia-nscq.so.2.0 \
     ${libdir}/libnvidia-nscq.so.2 \
     ${libdir}/libnvidia-nscq.so \
-    ${bindir}/nscq-cli \
 "
